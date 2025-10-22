@@ -144,7 +144,6 @@ export class ApiAuthService implements AuthService {
       return user;
     } catch (error) {
     // 3. If the request fails (e.g., session invalid), clear the token and return null
-      console.warn('error, cannot get current user', error);
       this.tokenManager.clearToken();
       return null;
     }
